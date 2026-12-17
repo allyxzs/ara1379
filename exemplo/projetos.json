@@ -1,0 +1,51 @@
+{
+  "projects": [
+    {
+      "name": "Festa do Boi de Papel",
+      "tradition": "Bumba meu boi",
+      "region": "Maranhão",
+      "motifs": [
+        "boi",
+        "fogueira",
+        "bordado"
+      ],
+      "materials": [
+        "papel",
+        "tecido",
+        "madeira"
+      ],
+      "community_consent": true,
+      "risk": "low"
+    },
+    {
+      "name": "Saci de Barro",
+      "tradition": "Saci-Pererê",
+      "region": "Vale do Paraíba",
+      "motifs": [
+        "gorro",
+        "redemoinho"
+      ],
+      "materials": [
+        "barro",
+        "palha"
+      ],
+      "community_consent": true,
+      "risk": "medium"
+    },
+    {
+      "name": "Curupira Sonoro",
+      "tradition": "Curupira",
+      "region": "Amazônia",
+      "motifs": [
+        "floresta",
+        "pegadas",
+        "sons"
+      ],
+      "materials": [
+        "bambu"
+      ],
+      "community_consent": false,
+      "risk": "high"
+    }
+  ]
+}
