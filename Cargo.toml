@@ -1,0 +1,18 @@
+[package]
+name = "ara1379"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1379 Folklore Atelier - local folklore-inspired projects, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1379"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1379"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
